@@ -2,6 +2,8 @@
 
 A fictional starting point for the eat, drink and stay design family. Everything about Mereford Table is made up: replace it all before you publish.
 
+<p align="center"><strong><a href="https://sebharmsworth.github.io/unremarkable-01-eat-drink-and-stay/">View the live demo</a></strong> · <a href="https://github.com/SebHarmsworth/unremarkable-01-eat-drink-and-stay/generate">Use this template</a></p>
+
 <p align="center">
   <img src="docs/screenshots/desktop.png" alt="Mereford Table home page on a laptop" width="72%">
   <img src="docs/screenshots/phone.png" alt="Mereford Table home page on a phone" width="22%">
