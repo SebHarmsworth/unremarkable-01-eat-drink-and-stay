@@ -1,5 +1,6 @@
 ---
 title: "Events"
+description: "Foragers' lunches, wine suppers and harvest dinners at Mereford Table. Small tables, set menus and booking through the contact page."
 noindex: true
-sections: [{"_block": "text", "title": "Events", "body": "<p>See when the next supper or tasting is planned.</p>"}, {"_block": "events", "title": "Upcoming dates", "layout": "next", "count": 4}]
+sections: [{"_block": "text", "title": "Suppers, tastings and set-menu lunches", "body": "<p>A few times a year the kitchen puts on something special: a set menu built around one ingredient, a wine producer at the table or a long harvest supper. Places are limited and tickets are paid in advance. [fill in: how tickets are bought and refunded | example: Pay a £20 deposit when you book; it is refundable up to 7 days before the event]</p><p>Private suppers for six to fourteen people are available on any day we are closed to the public.</p>"}, {"_block": "events", "title": "Upcoming dates", "layout": "upcoming", "count": 6}, {"_block": "items", "kind": "service", "tag": "dining", "layout": "cards", "title": "Private and group dining"}, {"_block": "cta", "style": "band", "title": "Planning a private supper?", "text": "Tell us the size of your group and the sort of meal you have in mind.", "button": {"label": "Enquire about a supper", "link": "/contact/"}, "secondary": {"label": "Call 01632 960214", "link": "tel:01632960214"}}]
 ---

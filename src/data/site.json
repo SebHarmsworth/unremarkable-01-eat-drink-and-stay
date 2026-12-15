@@ -1,13 +1,13 @@
 {
   "name": "Mereford Table",
   "tagline": "Seasonal lunches and a quiet place to stay",
-  "description": "Find out what’s on the table and plan your visit.",
+  "description": "Seasonal lunches and suppers in Mereford, with three quiet rooms upstairs.",
   "theme": {
     "preset": "warm-table"
   },
   "header_layout": "centred",
   "footer_layout": "columns",
-  "mobile_call_bar": false,
+  "mobile_call_bar": true,
   "nav": [
     {
       "label": "Menu",
@@ -31,10 +31,15 @@
     }
   ],
   "main_action": {
-    "label": "See the menu",
-    "link": "/menu/"
+    "label": "Book a table",
+    "link": "/contact/"
   },
-  "contact": {},
+  "contact": {
+    "phone": "01632 960214",
+    "email": "table@example.com",
+    "address": "14 Market Row, Mereford MR1 4AA",
+    "hours": "[fill in: confirmed opening hours | example: Tuesday to Saturday 9am to 9.30pm, Sunday 10am to 4pm, closed Monday]"
+  },
   "footer": {
     "text": "Mereford Table is a fictional example.",
     "columns": [
@@ -56,5 +61,43 @@
         ]
       }
     ]
+  },
+  "motion": "subtle",
+  "business": {
+    "type": "Restaurant",
+    "street_address": "14 Market Row",
+    "locality": "Mereford",
+    "postal_code": "MR1 4AA",
+    "country": "GB",
+    "price_range": "££",
+    "hours": [
+      {
+        "days": [
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "09:00",
+        "closes": "21:30"
+      },
+      {
+        "days": [
+          "Sunday"
+        ],
+        "opens": "10:00",
+        "closes": "16:00"
+      }
+    ],
+    "legal": {
+      "registered_name": "[fill in: registered business name | example: Mereford Table Ltd]",
+      "company_number": "[fill in: company number | example: 00000000]",
+      "registered_office": "[fill in: registered office | example: 14 Market Row, Mereford MR1 4AA]",
+      "registered_in": "[fill in: place of registration | example: England and Wales]",
+      "vat_number": "[fill in: VAT number, if registered | example: GB 000 0000 00]",
+      "regulator": "[fill in: the council that registers your food business | example: Mereford District Council, Environmental Health]",
+      "registration_number": "[fill in: food business registration or premises licence number | example: 00000]"
+    }
   }
 }
